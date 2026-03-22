@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Exercise01.ComparableBook/zad-1-Sravnima_kniga.csproj" />
+  <Project Path="Exercise02.BookComparator/zad-2-Sravnqvashtiqt_knigi.csproj" />
+  <Project Path="Exercise03.ComparingObjects/zad-3-Sravnqvane_na_obekti.csproj" />
+  <Project Path="Exercise04.StrategyPattern/zad-4-Shablon_Strategy.csproj" />
+  <Project Path="Exercise05.EqualityLogic/zad-5-Logika_za_ednakvost.csproj" />
+</Solution>
